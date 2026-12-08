@@ -34,6 +34,8 @@ The GitHub Actions workflow runs installation, lint, type checking and a product
 
 ## Project demos
 
+- [CareBridge](https://web-production-fa225239.up.railway.app/login) presents synthetic care plans in a read-only public demo using the offline extractor. Its case study distinguishes the current MySQL team application from Jai's earlier Firestore contribution and links the public source repository.
+- [Bike Share Shift Planner](https://rap-bike-share-shift-planner.streamlit.app/) compares next-day rental forecasts and explains crew preparation windows. The project register links its source and reports the recorded chronological holdout result, rather than implying live station forecasts.
 - [CheckMate](https://jai-checkmate-local.belovedbaton2.chatgpt.site/) is a free, same-device two-player chess demo. The repository also contains the Socket.IO multiplayer application, which needs a running server.
 - [FraudLens](https://jaiaakash21.github.io/acentra-Goodfellas/) is a free, browser-hosted reviewer console using sample transactions. Live fraud scoring and persistence need its FastAPI service.
 - Case studies show a live demo only when a working public deployment exists. Projects that depend on unavailable credentials, datasets, or server infrastructure retain their source links without implying they are hosted.

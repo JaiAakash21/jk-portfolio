@@ -67,7 +67,7 @@ export const projects: Project[] = [
     slug: "carebridge", index: "02", title: "CareBridge", kind: "Healthcare workflows · Acentra finals", year: "2026",
     summary: "A discharge follow-up coordinator that turns instructions into tasks and holds flagged items for clinician review.",
     problem: "A discharge instruction can require a provider match or clinical review before a follow-up task is ready to proceed.",
-    solution: "A Python workflow tracks each instruction through task creation, review and release. FastAPI exposes the transitions, Firestore stores their state and role checks limit who can approve a task.",
+    solution: "The current team application uses FastAPI, MySQL and SQLAlchemy to track discharge instructions, source evidence, clinician review and patient tasks. Candidate instructions pass schema validation, source-quote checks and a deterministic review gate before activation.",
     contribution: "I built the FastAPI backend scaffold, migrated workflow state to Firestore and wrote acceptance checks for the instruction lifecycle. My branch includes provider matching, role checks and append-only audit events.",
     architecture: ["Intake receives discharge instructions", "Workflow creates follow-up tasks", "Flagged tasks wait for clinician approval", "Approved tasks proceed with an audit record"],
     decisions: [
@@ -75,8 +75,11 @@ export const projects: Project[] = [
       { title: "Check the whole lifecycle", body: "Acceptance checks exercise the sequence from instruction intake to task release, including the review hold." },
     ],
     features: ["Clinician review holds", "Role-based access checks", "Provider matching", "Append-only audit events"],
-    stack: ["Python", "FastAPI", "Firestore", "Firebase Authentication"],
-    plate: "review", note: "Team project for the Acentra finals. The source repository is private.", featured: true,
+    stack: ["Python", "FastAPI", "MySQL", "SQLAlchemy", "Next.js", "TypeScript"],
+    plate: "review",
+    repo: "https://github.com/JaiAakash21/Acentra-Goodfellas-PS-2",
+    demo: "https://web-production-fa225239.up.railway.app/login",
+    note: "Team project for the Acentra finals. My contribution describes the earlier Firestore branch. The public demo uses synthetic care plans, an offline extractor and read-only shared records.", featured: true,
   },
   {
     slug: "offline-first-notes",
@@ -480,6 +483,13 @@ export function getProject(slug: string) {
 
 /** Smaller builds, listed as an index rather than given full case studies. */
 export const alsoBuilt = [
+  {
+    title: "Bike Share Shift Planner",
+    desc: "Next-day hourly rental forecasts with three model comparisons, model-rerun explanations and crew preparation windows. Chronological holdout MAE: 53.62 rentals for gradient boosting versus 62.87 for last week's baseline.",
+    stack: "Python · Streamlit · scikit-learn",
+    href: "https://github.com/JaiAakash21/rap-bike-share-demand-planner",
+    note: "Forecasts use historical citywide rentals; live station inventory is a separate view.",
+  },
   {
     title: "Campus Energy Consumption Tracker",
     desc: "Energy monitoring with automated workflows, AI-assisted complaint analysis and API integration.",
