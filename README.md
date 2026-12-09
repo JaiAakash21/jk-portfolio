@@ -32,7 +32,7 @@ The GitHub Actions workflow runs installation, lint, type checking and a product
 - `src/components/DeliveryTrace.tsx` contains the illustrative replay of the recorded recovery test. It runs entirely in the browser.
 - `public/JaiAakash_S_Resume.pdf` is the résumé served by every download link.
 - `resume/Jai_Aakash_S_Resume.tex` is the complete Overleaf-ready backend LaTeX source. [Resume editing and evidence notes](resume/README.md) document verified claims, training credentials and compilation steps. The role-specific revision selects the credentials and project evidence relevant to each application; the evidence register retains additional training for future tailoring.
-- [Role-specific resume pack](resume/README.md) includes separate one-page backend/SDE, AI/GenAI, workflow automation/API integration and ML/computer-vision resumes, with standalone LaTeX and PDFs. The [role guide](resume/ROLE_GUIDE.md) records research, matching projects/credentials and honest skill gaps. The portfolio's default download remains the backend version.
+- [Role-specific resume pack](resume/README.md) includes seven one-page versions: Software Developer, Full-Stack, Frontend/React, backend, AI/GenAI, workflow automation/API integration and ML/computer vision, with standalone LaTeX and PDFs. The [role guide](resume/ROLE_GUIDE.md) records research, matching projects/credentials and honest skill gaps. The portfolio's default download remains the backend version.
 
 ## Project demos
 

@@ -1,12 +1,15 @@
 # Role-specific resumes
 
-Prepared 9 December 2026 from Jai's recorded contributions, project documentation, LinkedIn credentials and current employer role descriptions. All four versions use the same verified contact, education and employment facts. Project selection, bullet order, skills and credentials change by role.
+Prepared and expanded 9 December 2026 from Jai's recorded contributions, project documentation, LinkedIn credentials and current employer role descriptions. All seven versions use the same verified contact, education and employment facts. Project selection, bullet order, skills and credentials change by role.
 
 ## Which version to use
 
 | Role | Source | Projects and emphasis | Relevant earned credentials |
 |---|---|---|---|
 | Backend / software engineering intern | [Existing main source](Jai_Aakash_S_Resume.tex) | RelayForge, CareBridge, FraudLens; Java/Python, APIs, transactions, messaging, failure recovery and tests | IBM Cybersecurity Fundamentals; Google Cloud Compute Basics skill badge |
+| General Software Developer / SDE intern | [Software Developer source](software-developer/main.tex) | RelayForge, CheckMate, Offline-First Notes; concurrency, authoritative game state, persistence, network failure and tests | IBM Cybersecurity Fundamentals; Google Cloud Compute Basics skill badge |
+| Full-Stack Developer intern | [Full-Stack source](full-stack/main.tex) | CampusFix, CheckMate, FraudLens; React, APIs, schema, authorization and client/server integration | IBM Cybersecurity Fundamentals; Google Cloud Compute Basics skill badge |
+| Frontend / React Developer intern | [Frontend source](frontend/main.tex) | Next.js portfolio, Offline-First Notes, CheckMate; responsive components, browser persistence, keyboard use and state | IBM Cybersecurity Fundamentals as supporting learning; project evidence is primary |
 | AI application / GenAI engineering intern | [AI/GenAI source](ai-genai/main.tex) | InfraMind internship retrieval/drafting; CareBridge review gates; bike-share evaluation; RelayForge reliability | Google Gemini/Imagen, AI Studio prototypes, speech/language APIs |
 | Workflow automation / API integration intern | [Automation source](automation/main.tex) | CareBridge state transitions and approvals; RelayForge event-driven integrations; Python security-reporting CLI | UiPath Academy training; IBM Make Agentic AI Work for You; IBM SkillsBuild/BharatCares bootcamp |
 | Applied ML / computer vision intern | [ML/vision source](ml-vision/main.tex) | Bike-share forecasting first, industrial defect inspection second; data cutoff, model selection, evaluation and error analysis | MANGO workshop/practical assessment; Google Gemini/Imagen skill badge |
@@ -18,6 +21,40 @@ PDFs are in [pdf/](pdf/). Each source is a standalone file: paste its complete c
 Jai selected **OCI Architect Associate** and the **full Hugging Face AI Agents Course** to complete. No completion or enrollment has been confirmed. A separate bottom line labels relevant study as **Planned learning -- not yet earned**. It is never mixed into the earned credential section or presented as in progress.
 
 The requested drafts show that line. For applications where planned study adds little, change `\showplannedtrue` to `\showplannedfalse` and recompile. When a credential is actually earned, replace the relevant planned entry with its exact issued name, date and verification URL. Passing HF Unit 1 does not establish full-course completion. Until practical work is done, neither planned course adds new project claims or skills to these resumes.
+
+The Frontend version omits planned HF/OCI study because neither is central to the target role. The two new Software Developer and Full-Stack versions retain only the relevant OCI planned line. This does not change their status in the learning plan.
+
+## Expanded software, full-stack and frontend selection
+
+Jai requested dedicated Software Developer and Full-Stack resumes after the original four. A distinct Frontend/React version is also supported by the web internship and multiple existing interfaces; it is the additional applicable role selected for this expansion.
+
+### Software Developer versus the backend version
+
+Use the Software Developer version for general SDE/software-engineering internship descriptions. It shows broader problem solving through a reliable delivery system, a real-time multiplayer application and encrypted/offline browser persistence. Use the original backend version when the posting specifically prioritizes Spring Boot/FastAPI services, database transactions and API integration. The general version changes the project evidence, rather than only replacing the headline.
+
+[Amazon's student SDE guidance](https://www.amazon.jobs/content/en-gb/career-programs/university/sde) was rechecked during this expansion and lists coding, programming languages, data structures, algorithms and object-oriented design. It is a competency reference, not a specific application or proof of independent DSA performance. No unverified coding-round score, contest rating or LeetCode total is added.
+
+Interview prompts: explain a conditional delivery claim; identify the authoritative game state; distinguish client validation from server validation; describe the encrypted action queue and replay order; discuss limitations of at-least-once delivery and browser-local storage.
+
+### Full-Stack Developer
+
+The accessible employer [GenMitra Full Stack Developer Intern page](https://tech.genmitra.com/careers/full-stack-developer), checked 9 December, describes React interfaces, Node.js APIs, database models and end-to-end features. The [Swarthmore-hosted Counterfind listing](https://careercenter.swarthmore.edu/jobs/counterfind-inc-full-stack-engineering-intern/) was indexed with frontend frameworks, API development and SQL basics but could not be opened. These sources inform role scope; no claim of eligibility or application is made.
+
+CampusFix supplies personally owned UI/API/schema/security evidence; CheckMate supplies React/Node real-time integration; FraudLens supplies scoped team integration and API tests. CampusFix uses PHP/MySQL, so the resume does not relabel it as Node/PostgreSQL or claim a MERN stack. Next.js is a supported skill through the portfolio but is not falsely attached to the featured PHP or Express projects.
+
+Interview prompts: trace a ticket from React through the PHP endpoint to MySQL; explain session/CSRF handling; distinguish protected frontend routes from API authorization; explain same-origin deployment; trace a Socket.IO move; describe the team boundary in FraudLens.
+
+### Frontend / React Developer
+
+[Constructor TECH's Frontend Engineer Intern listing](https://job-boards.greenhouse.io/constructortech/jobs/4772104101), [GenMitra's frontend internship](https://tech.genmitra.com/careers/frontend-developer) and [Sylica's frontend internship](https://sylicaai.com/jobs/frontend-developer-intern) were indexed with responsive interfaces, React/TypeScript or Next.js, accessibility and API integration. Only search summaries were used for these examples, and locations/availability are not treated as India application recommendations.
+
+The Frontend resume leads with actual interface projects before the internships: the Next.js portfolio, browser-based encrypted notes and CheckMate. The portfolio source/README supports shared project data, static case-study generation, sitemap/share images, reduced-motion fallbacks and keyboard-operable trace controls with live announcements. No Lighthouse score, bundle-size improvement or unverified load-time metric is added.
+
+Interview prompts: component/state boundaries; source-of-truth game state; keyboard operability and live announcements; reduced-motion fallbacks; service-worker caching; IndexedDB persistence; limitations of browser storage and the simulated sync server.
+
+### Newly checked project boundaries
+
+Fetched and read the public READMEs for [CampusFix](https://github.com/JaiAakash21/Campusfix), [CheckMate](https://github.com/JaiAakash21/CheckMate) and [Offline-First App](https://github.com/JaiAakash21/Offline-First-App) during this expansion. CampusFix documents roles, PHP/MySQL, prepared statements, CSRF controls, same-origin delivery and SPA rewrites. CheckMate documents a separate server and browser-only local-play demo. Offline-First App explicitly uses an **in-memory simulated server** for sequential sync replay. The new resumes preserve these distinctions and omit unverified latency claims. The portfolio README and relevant trace/CSS source were also checked locally. These were evidence reads, not new application deployments or runtime feature tests.
 
 ## Research and selection rationale
 
@@ -84,6 +121,6 @@ The [LinkedIn certification section](https://www.linkedin.com/in/jaiaakash21/det
 
 ## Delivery checks
 
-All four saved sources passed the built-in LaTeX compiler and were exported with Tectonic. Every final page was rendered and visually inspected. Text extraction, links, page bounds, metadata, planned-status wording and overflow warnings were checked. This verifies document integrity, not job eligibility or a guaranteed ATS score.
+All seven saved sources passed the built-in LaTeX compiler and were exported with Tectonic. Every final page was rendered and visually inspected. Text extraction, links, page bounds, metadata, planned-status wording and overflow warnings were checked. The three new documents have 9 clickable links each and 415/394/388 extracted words respectively (Software Developer / Full-Stack / Frontend). This verifies document integrity, not job eligibility or a guaranteed ATS score.
 
 Before each application: read the actual job description, choose the closest version, remove irrelevant skills, keep supportable ownership, and rehearse every listed project. The ML and automation variants do not change Jai's primary placement direction unless he explicitly decides to do so.

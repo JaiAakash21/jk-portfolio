@@ -1,10 +1,13 @@
 # Jai Aakash S - resume
 
-Four role-specific resumes target backend/software engineering, AI/GenAI applications, workflow automation/API integration, and applied ML/computer vision. Updated 9 December 2026. The [role guide](ROLE_GUIDE.md) explains project/credential choices, job-market research, evidence limits and interview preparation.
+Seven role-specific resumes target software development, full-stack development, frontend/React, backend engineering, AI/GenAI applications, workflow automation/API integration, and applied ML/computer vision. Updated 9 December 2026. The [role guide](ROLE_GUIDE.md) explains project/credential choices, job-market research, evidence limits and interview preparation.
 
 | Version | Standalone LaTeX | PDF |
 |---|---|---|
 | Backend / SDE (default portfolio download) | [Source](Jai_Aakash_S_Resume.tex) | [PDF](pdf/Jai_Aakash_S_Backend_Resume.pdf) |
+| Software Developer (general SDE roles) | [Source](software-developer/main.tex) | [PDF](pdf/Jai_Aakash_S_Software_Developer_Resume.pdf) |
+| Full-Stack Developer | [Source](full-stack/main.tex) | [PDF](pdf/Jai_Aakash_S_Full_Stack_Resume.pdf) |
+| Frontend / React Developer | [Source](frontend/main.tex) | [PDF](pdf/Jai_Aakash_S_Frontend_Resume.pdf) |
 | AI / GenAI applications | [Source](ai-genai/main.tex) | [PDF](pdf/Jai_Aakash_S_AI_GenAI_Resume.pdf) |
 | Workflow automation / API integration | [Source](automation/main.tex) | [PDF](pdf/Jai_Aakash_S_Automation_Resume.pdf) |
 | ML / computer vision | [Source](ml-vision/main.tex) | [PDF](pdf/Jai_Aakash_S_ML_Vision_Resume.pdf) |
@@ -58,4 +61,4 @@ The document uses a single text column, ordinary section headings, visible conta
 
 ## Validation, 9 December 2026
 
-All four exact sources passed the built-in desktop LaTeX compiler and were exported with Tectonic 0.17.0. Every rendered page was visually inspected. Each PDF is one A4 page with 10.5-point body text, clean extracted text, correct author/role metadata and no overfull-box warnings or text outside the margins. Clickable-link counts: backend 9, AI/GenAI 10, automation 9 and ML/vision 7. Planned study is explicitly labeled not yet earned. The sources are configured for pdfLaTeX on Overleaf; that separate compiler was not run locally. Earlier portfolio/project URL checks returned HTTP 200; credential verification depth and job-page access limitations are recorded in the role guide.
+All seven exact sources passed the built-in desktop LaTeX compiler and were exported with Tectonic 0.17.0. Every rendered page was visually inspected. Each PDF is one A4 page with 10.5-point body text, clean extracted text, correct author/role metadata and no overfull-box warnings or text outside the margins. Clickable-link counts: backend 9, AI/GenAI 10, automation 9, ML/vision 7, Software Developer 9, Full-Stack 9 and Frontend 9. Relevant planned study is explicitly labeled not yet earned; the Frontend version omits unrelated planned study. The sources are configured for pdfLaTeX on Overleaf; that separate compiler was not run locally. Earlier portfolio/project URL checks returned HTTP 200; credential verification depth and job-page access limitations are recorded in the role guide.
