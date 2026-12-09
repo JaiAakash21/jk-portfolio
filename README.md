@@ -31,6 +31,7 @@ The GitHub Actions workflow runs installation, lint, type checking and a product
 - `src/lib/site.ts` contains the canonical origin, contact links and navigation.
 - `src/components/DeliveryTrace.tsx` contains the illustrative replay of the recorded recovery test. It runs entirely in the browser.
 - `public/JaiAakash_S_Resume.pdf` is the résumé served by every download link.
+- `resume/Jai_Aakash_S_Resume.tex` is the complete Overleaf-ready LaTeX source. [Resume editing and evidence notes](resume/README.md) document verified claims, training credentials and compilation steps. The December 2026 revision adds TANSAM AR/VR internship training and IBM SkillsBuild cybersecurity training while emphasizing tested backend work.
 
 ## Project demos
 

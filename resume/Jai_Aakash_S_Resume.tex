@@ -1,0 +1,98 @@
+% Single-file resume. Paste this entire file into Overleaf main.tex.
+% Compile with pdfLaTeX (Overleaf) or tectonic. No external assets required.
+% Content reviewed: 9 December 2026. Evidence and editing notes: README.md.
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=1.35cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\hypersetup{pdftitle={Jai Aakash S - Software Engineering Resume},
+  pdfauthor={Jai Aakash S},pdfsubject={Backend and software engineering internships}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\raggedbottom
+\urlstyle{same}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\setlist[itemize]{leftmargin=13pt,label=\textbullet,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\project}[3]{\vspace{3pt}\textbf{#1}\enspace|\enspace #2\hfill\href{#3}{\underline{Source}}\par}
+\begin{document}
+\fontsize{10.5}{12.2}\selectfont
+\begin{center}
+  {\fontsize{25}{28}\selectfont\bfseries Jai Aakash S}\\[3pt]
+  {\large Backend \& Software Engineering}\\[4pt]
+  Chennai, India\enspace|\enspace\href{mailto:jaiaakashs21@gmail.com}{jaiaakashs21@gmail.com}\enspace|\enspace +91 80986 15834\\[2pt]
+  \href{https://www.jaiaakash.xyz}{\underline{jaiaakash.xyz}}\enspace|\enspace
+  \href{https://github.com/JaiAakash21}{\underline{github.com/JaiAakash21}}\enspace|\enspace
+  \href{https://www.linkedin.com/in/jaiaakash21/}{\underline{linkedin.com/in/jaiaakash21}}
+\end{center}
+\vspace{-8pt}
+
+\section{Education}
+\entry{Rajalakshmi Engineering College, Chennai}{2024 -- 2028}
+B.E. Computer Science and Engineering\hfill\textbf{CGPA: 9.17}\par
+
+\section{Technical Skills}
+\textbf{Languages:} Java, Python, SQL, TypeScript, JavaScript\\
+\textbf{Backend \& interfaces:} Spring Boot, FastAPI, REST APIs, Pydantic, SQLAlchemy, React, Next.js\\
+\textbf{Data \& messaging:} PostgreSQL, Apache Kafka, Redis, Firestore, SQLite, MySQL\\
+\textbf{Testing \& delivery:} Docker, Git, GitHub Actions, JUnit, Testcontainers, pytest, Playwright, OpenTelemetry
+
+\section{Experience}
+\entry{AR/VR Internship Programme \textnormal{| TANSAM}}{13--21 Aug 2026}
+\begin{itemize}
+  \item Completed training in AR/VR content creation and application development; modelled a 3D mug and a basic architectural structure in Blender and explored Unity development workflows.
+\end{itemize}
+\entry{Backend Development Intern \textnormal{| Zenvic Software Solutions Pvt. Ltd.}}{Jun -- Jul 2026}
+\begin{itemize}
+  \item Built FastAPI endpoints for InfraMind incident intake, root cause analysis, reporting and health checks, with Pydantic validation and SQLAlchemy persistence in SQLite.
+  \item Developed an LLM-assisted postmortem generator that retrieves similar incidents through keyword and field matching to provide context for report drafting.
+\end{itemize}
+\entry{Web Development Intern \textnormal{| Zenvic Software Solutions Pvt. Ltd.}}{Dec 2025}
+\begin{itemize}
+  \item Built reusable React components for responsive pages and resolved cross-browser rendering issues.
+\end{itemize}
+
+\section{Selected Engineering Projects}
+\project{RelayForge}{Webhook Delivery Platform}{https://github.com/JaiAakash21/RELAYFORGE}
+\textit{Java 21, Spring Boot, PostgreSQL, Apache Kafka, Redis, Docker, Testcontainers}
+\begin{itemize}
+  \item Built a multi-tenant delivery pipeline with a transactional outbox; verified HTTP 202 acceptance during a Kafka outage and successful delivery of the same event after broker restart.
+  \item Implemented worker leases, stalled-delivery recovery and exponential backoff with jitter; verified that conditional SQL claims prevented an extra outbound request in a duplicate-message test.
+  \item Added HMAC-SHA256 signing and dead-letter replay with preserved attempt history. Validated the platform with \textbf{180 unit, 34 container integration and 21 browser tests} in local verification.
+\end{itemize}
+\project{CareBridge}{Discharge Follow-up Coordinator}{https://github.com/JaiAakash21/Acentra-Goodfellas-PS-2/tree/jk-branch}
+\textit{Python, FastAPI, Firestore, Firebase Authentication}\enspace|\enspace\textit{Acentra team project}
+\begin{itemize}
+  \item Built the FastAPI backend scaffold and Firestore-backed workflow to turn discharge instructions into follow-up tasks, holding flagged items until clinician approval.
+  \item Added role checks, provider matching and append-only audit events; wrote acceptance checks for the instruction lifecycle.
+\end{itemize}
+\project{FraudLens}{Explainable Fraud Review}{https://github.com/JaiAakash21/acentra-Goodfellas}
+\textit{Python, FastAPI, React, TypeScript}\enspace|\enspace\textit{Acentra team project}
+\begin{itemize}
+  \item Integrated the team's fraud engine with FastAPI and a React reviewer console, mapping risk scores and triggered-rule evidence into transaction review.
+  \item Added API tests for velocity, amount, geographic and multi-rule scenarios to check scoring and reviewer triage.
+\end{itemize}
+
+\section{Hackathons \& Training}
+\begin{itemize}
+  \item \textbf{Finalist, Acentra Health Build to Care 2026} --- Team Goodfellas, CareBridge and FraudLens.
+  \item \textbf{Finalist, AI Nexus Hackathon} --- Contributed FastAPI services and a Next.js dashboard to \href{https://github.com/JaiAakash21/crimelens-ai}{\underline{CrimeLens AI}}, an urban safety platform using incident hotspots in route planning.
+  \item \textbf{First place, Actionpackd 7PM Dev Challenge.}
+  \item \textbf{IBM SkillsBuild Cybersecurity BootCamp} --- BharatCares, 5--19 Oct 2026. Earned a training certificate and built a Python scanner for HTTPS, HTTP security headers and CORS checks.
+\end{itemize}
+% TANSAM is listed under Experience as an internship training programme.
+% Additional participation and training belong in the evidence register, not as
+% implied wins, employment at IBM, or professional certification credentials.
+\end{document}
