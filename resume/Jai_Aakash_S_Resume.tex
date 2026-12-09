@@ -14,7 +14,7 @@
   \input{glyphtounicode}
   \pdfgentounicode=1
 \fi
-\hypersetup{pdftitle={Jai Aakash S - Software Engineering Resume},
+\hypersetup{pdftitle={Jai Aakash S - backend Resume},
   pdfauthor={Jai Aakash S},pdfsubject={Backend and software engineering internships}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
@@ -27,6 +27,8 @@
 \setlist[itemize]{leftmargin=13pt,label=\textbullet,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
 \newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
 \newcommand{\project}[3]{\vspace{3pt}\textbf{#1}\enspace|\enspace #2\hfill\href{#3}{\underline{Source}}\par}
+\newif\ifshowplanned
+\showplannedtrue
 \begin{document}
 \fontsize{10.5}{12.2}\selectfont
 \begin{center}
@@ -42,18 +44,12 @@
 \section{Education}
 \entry{Rajalakshmi Engineering College, Chennai}{2024 -- 2028}
 B.E. Computer Science and Engineering\hfill\textbf{CGPA: 9.17}\par
-
 \section{Technical Skills}
 \textbf{Languages:} Java, Python, SQL, TypeScript, JavaScript\\
-\textbf{Backend \& interfaces:} Spring Boot, FastAPI, REST APIs, Pydantic, SQLAlchemy, React, Next.js\\
+\textbf{Backend:} Spring Boot, FastAPI, REST APIs, Pydantic, SQLAlchemy\\
 \textbf{Data \& messaging:} PostgreSQL, Apache Kafka, Redis, Firestore, SQLite, MySQL\\
-\textbf{Testing \& delivery:} Docker, Git, GitHub Actions, JUnit, Testcontainers, pytest, Playwright, OpenTelemetry
-
+\textbf{Delivery \& testing:} Docker, Git, GitHub Actions, JUnit, Testcontainers, pytest, Playwright
 \section{Experience}
-\entry{AR/VR Internship Programme \textnormal{| TANSAM}}{13--21 Aug 2026}
-\begin{itemize}
-  \item Completed training in AR/VR content creation and application development; modelled a 3D mug and a basic architectural structure in Blender and explored Unity development workflows.
-\end{itemize}
 \entry{Backend Development Intern \textnormal{| Zenvic Software Solutions Pvt. Ltd.}}{Jun -- Jul 2026}
 \begin{itemize}
   \item Built FastAPI endpoints for InfraMind incident intake, root cause analysis, reporting and health checks, with Pydantic validation and SQLAlchemy persistence in SQLite.
@@ -63,36 +59,36 @@ B.E. Computer Science and Engineering\hfill\textbf{CGPA: 9.17}\par
 \begin{itemize}
   \item Built reusable React components for responsive pages and resolved cross-browser rendering issues.
 \end{itemize}
-
 \section{Selected Engineering Projects}
 \project{RelayForge}{Webhook Delivery Platform}{https://github.com/JaiAakash21/RELAYFORGE}
-\textit{Java 21, Spring Boot, PostgreSQL, Apache Kafka, Redis, Docker, Testcontainers}
+\textit{Java 21, Spring Boot, PostgreSQL, Kafka, Redis, Docker, Testcontainers}
 \begin{itemize}
-  \item Built a multi-tenant delivery pipeline with a transactional outbox; verified HTTP 202 acceptance during a Kafka outage and successful delivery of the same event after broker restart.
-  \item Implemented worker leases, stalled-delivery recovery and exponential backoff with jitter; verified that conditional SQL claims prevented an extra outbound request in a duplicate-message test.
-  \item Added HMAC-SHA256 signing and dead-letter replay with preserved attempt history. Validated the platform with \textbf{180 unit, 34 container integration and 21 browser tests} in local verification.
+  \item Built a multi-tenant delivery pipeline with a transactional outbox; verified HTTP 202 acceptance during a Kafka outage and delivery of the same event after broker restart.
+  \item Implemented worker leases, stalled-delivery recovery and exponential backoff with jitter. In a duplicate-message test, conditional SQL claims prevented an extra outbound request.
+  \item Added HMAC-SHA256 signing and dead-letter replay with preserved attempt history. Validated the platform with \textbf{180 unit, 34 container integration and 21 browser tests} in local runs.
 \end{itemize}
 \project{CareBridge}{Discharge Follow-up Coordinator}{https://github.com/JaiAakash21/Acentra-Goodfellas-PS-2/tree/jk-branch}
-\textit{Python, FastAPI, Firestore, Firebase Authentication}\enspace|\enspace\textit{Acentra team project}
+\textit{Python, FastAPI, Firestore, Firebase Authentication | Team project}
 \begin{itemize}
-  \item Built the FastAPI backend scaffold and Firestore-backed workflow to turn discharge instructions into follow-up tasks, holding flagged items until clinician approval.
+  \item Built the FastAPI scaffold and Firestore-backed instruction workflow, holding flagged follow-up tasks until clinician approval.
   \item Added role checks, provider matching and append-only audit events; wrote acceptance checks for the instruction lifecycle.
 \end{itemize}
 \project{FraudLens}{Explainable Fraud Review}{https://github.com/JaiAakash21/acentra-Goodfellas}
-\textit{Python, FastAPI, React, TypeScript}\enspace|\enspace\textit{Acentra team project}
+\textit{Python, FastAPI, React, TypeScript | Team project}
 \begin{itemize}
-  \item Integrated the team's fraud engine with FastAPI and a React reviewer console, mapping risk scores and triggered-rule evidence into transaction review.
+  \item Integrated the team\textquotesingle s fraud engine with FastAPI and a React reviewer console, mapping risk scores and triggered-rule evidence into transaction review.
   \item Added API tests for velocity, amount, geographic and multi-rule scenarios to check scoring and reviewer triage.
 \end{itemize}
-
-\section{Hackathons \& Training}
+\section{Credentials \& Assessed Training}
 \begin{itemize}
-  \item \textbf{Finalist, Acentra Health Build to Care 2026} --- Team Goodfellas, CareBridge and FraudLens.
-  \item \textbf{Finalist, AI Nexus Hackathon} --- Contributed FastAPI services and a Next.js dashboard to \href{https://github.com/JaiAakash21/crimelens-ai}{\underline{CrimeLens AI}}, an urban safety platform using incident hotspots in route planning.
-  \item \textbf{First place, Actionpackd 7PM Dev Challenge.}
-  \item \textbf{IBM SkillsBuild Cybersecurity BootCamp} --- BharatCares, 5--19 Oct 2026. Earned a training certificate and built a Python scanner for HTTPS, HTTP security headers and CORS checks.
+  \item \href{https://www.credly.com/badges/0efce882-ac2f-41c6-964b-c15056d71c0c/public_url}{\underline{Cybersecurity Fundamentals}} --- IBM, Oct 2026.
+  \item \href{https://www.credly.com/badges/0ebaf0f0-1177-489b-84e1-5a0b3d6c0255/public_url}{\underline{The Basics of Google Cloud Compute Skill Badge}} --- Google Cloud, Sep 2026.
 \end{itemize}
-% TANSAM is listed under Experience as an internship training programme.
-% Additional participation and training belong in the evidence register, not as
-% implied wins, employment at IBM, or professional certification credentials.
+\section{Achievements}
+\textbf{Finalist:} Acentra Health Build to Care 2026 (Team Goodfellas); AI Nexus Hackathon.\\
+\textbf{First place:} Actionpackd 7PM Dev Challenge.
+% Planned study is separate from earned credentials. Set false to hide for applications.
+\ifshowplanned
+\vspace{5pt}\par{\small\textbf{Planned learning -- not yet earned:} OCI Architect Associate.}
+\fi
 \end{document}

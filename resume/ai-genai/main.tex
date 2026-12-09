@@ -1,0 +1,93 @@
+% Single-file resume. Paste this entire file into Overleaf main.tex.
+% Compile with pdfLaTeX (Overleaf) or tectonic. No external assets required.
+% Content reviewed: 9 December 2026. Evidence and editing notes: README.md.
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=1.35cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\hypersetup{pdftitle={Jai Aakash S - AI Application and GenAI Engineering},
+  pdfauthor={Jai Aakash S},pdfsubject={AI Application and GenAI Engineering internships}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\raggedbottom
+\urlstyle{same}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\setlist[itemize]{leftmargin=13pt,label=\textbullet,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\project}[3]{\vspace{3pt}\textbf{#1}\enspace|\enspace #2\hfill\href{#3}{\underline{Source}}\par}
+\newif\ifshowplanned
+\showplannedtrue
+\begin{document}
+\fontsize{10.5}{12.2}\selectfont
+\begin{center}
+  {\fontsize{25}{28}\selectfont\bfseries Jai Aakash S}\\[3pt]
+  {\large AI Application \& GenAI Engineering}\\[4pt]
+  Chennai, India\enspace|\enspace\href{mailto:jaiaakashs21@gmail.com}{jaiaakashs21@gmail.com}\enspace|\enspace +91 80986 15834\\[2pt]
+  \href{https://www.jaiaakash.xyz}{\underline{jaiaakash.xyz}}\enspace|\enspace
+  \href{https://github.com/JaiAakash21}{\underline{github.com/JaiAakash21}}\enspace|\enspace
+  \href{https://www.linkedin.com/in/jaiaakash21/}{\underline{linkedin.com/in/jaiaakash21}}
+\end{center}
+\vspace{-8pt}
+
+\section{Education}
+\entry{Rajalakshmi Engineering College, Chennai}{2024 -- 2028}
+B.E. Computer Science and Engineering\hfill\textbf{CGPA: 9.17}\par
+\section{Technical Skills}
+\textbf{Development:} Python, SQL, FastAPI, Pydantic, SQLAlchemy, TypeScript, React, Next.js\\
+\textbf{Applied AI:} LLM integration, keyword/field-based incident retrieval, postmortem drafting\\
+\textbf{Data \& evaluation:} pandas, scikit-learn, chronological validation, MAE, RMSE, SQLite, PostgreSQL\\
+\textbf{Tools:} Git, Docker, pytest, Testcontainers\quad\textbf{GenAI labs:} Gemini, Imagen, Vertex AI
+\section{Experience}
+\entry{Backend Development Intern \textnormal{| Zenvic Software Solutions Pvt. Ltd.}}{Jun -- Jul 2026}
+\begin{itemize}
+  \item Developed an LLM-assisted postmortem generator for InfraMind, retrieving similar past incidents through keyword and field matching to provide context for report drafting.
+  \item Built FastAPI endpoints for incident intake, root cause analysis, reporting and health checks, with Pydantic validation and SQLAlchemy persistence in SQLite.
+\end{itemize}
+\entry{Web Development Intern \textnormal{| Zenvic Software Solutions Pvt. Ltd.}}{Dec 2025}
+\begin{itemize}
+  \item Built reusable React components for responsive pages and resolved cross-browser rendering issues.
+\end{itemize}
+\section{Selected Projects}
+\project{CareBridge}{Discharge Follow-up Coordinator}{https://github.com/JaiAakash21/Acentra-Goodfellas-PS-2/tree/jk-branch}
+\textit{Python, FastAPI, Firestore, Firebase Authentication | Team project}
+\begin{itemize}
+  \item Built the backend scaffold and Firestore-backed workflow that turns discharge instructions into follow-up tasks, keeping flagged tasks on hold for clinician approval.
+  \item Added role checks, provider matching and append-only audit events; wrote acceptance checks for the instruction lifecycle.
+\end{itemize}
+\project{Bike Share Shift Planner}{Forecasting \& Evaluation}{https://github.com/JaiAakash21/rap-bike-share-demand-planner}
+\textit{Python, pandas, scikit-learn, Streamlit}
+\begin{itemize}
+  \item Built next-day hourly demand forecasts with seasonal baselines and histogram gradient boosting; excluded target-derived counts and realized future weather to prevent leakage.
+  \item Compared models on a chronological December holdout: boosting MAE \textbf{53.62 rentals} versus \textbf{62.87} for the weekly baseline, across \textbf{670 observed hours}. Added model-rerun explanations.
+\end{itemize}
+\project{RelayForge}{Webhook Delivery Platform}{https://github.com/JaiAakash21/RELAYFORGE}
+\textit{Java, Spring Boot, PostgreSQL, Kafka, Docker}
+\begin{itemize}
+  \item Built a transactional-outbox delivery pipeline; verified event acceptance during a Kafka outage and recovery of the same delivery after restart, with recorded attempt history.
+\end{itemize}
+\section{Credentials \& Skill Badges}
+\begin{itemize}
+  \item \href{https://www.credly.com/badges/e5624e59-c2fc-47d2-aa5c-abf7ea477394/public_url}{\underline{Build Real World AI Applications with Gemini and Imagen Skill Badge}} --- Google Cloud, Sep 2026; hands-on challenge lab.
+  \item \href{https://www.credly.com/badges/bc2e5125-58ea-4ff8-a0db-2ee036ae36b0/public_url}{\underline{Develop AI-Powered Prototypes in Google AI Studio}} --- Google, Sep 2026.
+  \item \href{https://www.credly.com/badges/4d7f8ca5-e14c-4f5a-9efd-2a033aad0f2b/public_url}{\underline{Implement Speech and Language Solutions with Pre-trained APIs}} --- Google, Sep 2026.
+\end{itemize}
+\section{Achievements}
+\textbf{Finalist:} Acentra Health Build to Care 2026 (Team Goodfellas); AI Nexus Hackathon.\\
+\textbf{First place:} Actionpackd 7PM Dev Challenge.
+% Planned study is separate from earned credentials. Set false to hide for applications.
+\ifshowplanned
+\vspace{5pt}\par{\small\textbf{Planned learning -- not yet earned:} Hugging Face AI Agents full course; OCI Architect Associate.}
+\fi
+\end{document}

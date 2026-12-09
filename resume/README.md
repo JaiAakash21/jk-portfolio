@@ -1,11 +1,20 @@
 # Jai Aakash S - resume
 
-The application resume targets software and backend engineering internships. It includes education, technical skills, three internship/training experiences, selected engineering projects, hackathon finalist results and cybersecurity training. Updated 9 December 2026.
+Four role-specific resumes target backend/software engineering, AI/GenAI applications, workflow automation/API integration, and applied ML/computer vision. Updated 9 December 2026. The [role guide](ROLE_GUIDE.md) explains project/credential choices, job-market research, evidence limits and interview preparation.
+
+| Version | Standalone LaTeX | PDF |
+|---|---|---|
+| Backend / SDE (default portfolio download) | [Source](Jai_Aakash_S_Resume.tex) | [PDF](pdf/Jai_Aakash_S_Backend_Resume.pdf) |
+| AI / GenAI applications | [Source](ai-genai/main.tex) | [PDF](pdf/Jai_Aakash_S_AI_GenAI_Resume.pdf) |
+| Workflow automation / API integration | [Source](automation/main.tex) | [PDF](pdf/Jai_Aakash_S_Automation_Resume.pdf) |
+| ML / computer vision | [Source](ml-vision/main.tex) | [PDF](pdf/Jai_Aakash_S_ML_Vision_Resume.pdf) |
+
+Each version selects relevant completed credentials. Planned HF/OCI study is clearly separated as **not yet earned**, with no new agent/cloud project claims. Set `\showplannedfalse` in a source to omit that bottom line for applications. All versions are one-page A4 with selectable text, credential/source links and 10.5-point body text. No standalone UiPath bot, unverified vision accuracy or personal team AI integration ownership is claimed.
 
 ## Use in Overleaf
 
 1. Create a blank project at [Overleaf](https://www.overleaf.com/).
-2. Replace all of `main.tex` with [Jai_Aakash_S_Resume.tex](Jai_Aakash_S_Resume.tex).
+2. Replace all of `main.tex` with the complete source of the chosen version above.
 3. Select **pdfLaTeX** and recompile. The file contains its formatting and content; no images, fonts or other files need uploading.
 4. Download the PDF. For each application, reorder projects and relevant skills against the actual job description without adding unsupported claims.
 
@@ -49,4 +58,4 @@ The document uses a single text column, ordinary section headings, visible conta
 
 ## Validation, 9 December 2026
 
-Compiled the exact source with Tectonic 0.17.0 and inspected its rendered page. The output is one A4 page with 10.5-point body text, eight clickable links, clean extracted text and no overfull-box warnings or text outside the margins. Education, skills, experience, projects, achievements and training are present. All five portfolio/project destinations checked during the revision returned HTTP 200. LinkedIn research used the signed-in browser. The source is configured for pdfLaTeX on Overleaf; that separate compiler was not run locally.
+All four exact sources passed the built-in desktop LaTeX compiler and were exported with Tectonic 0.17.0. Every rendered page was visually inspected. Each PDF is one A4 page with 10.5-point body text, clean extracted text, correct author/role metadata and no overfull-box warnings or text outside the margins. Clickable-link counts: backend 9, AI/GenAI 10, automation 9 and ML/vision 7. Planned study is explicitly labeled not yet earned. The sources are configured for pdfLaTeX on Overleaf; that separate compiler was not run locally. Earlier portfolio/project URL checks returned HTTP 200; credential verification depth and job-page access limitations are recorded in the role guide.

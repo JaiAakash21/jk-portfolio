@@ -1,0 +1,89 @@
+% Single-file resume. Paste this entire file into Overleaf main.tex.
+% Compile with pdfLaTeX (Overleaf) or tectonic. No external assets required.
+% Content reviewed: 9 December 2026. Evidence and editing notes: README.md.
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=1.35cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\hypersetup{pdftitle={Jai Aakash S - Machine Learning and Computer Vision},
+  pdfauthor={Jai Aakash S},pdfsubject={Machine Learning and Computer Vision internships}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\raggedbottom
+\urlstyle{same}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+\setlist[itemize]{leftmargin=13pt,label=\textbullet,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\project}[3]{\vspace{3pt}\textbf{#1}\enspace|\enspace #2\hfill\href{#3}{\underline{Source}}\par}
+\newif\ifshowplanned
+\showplannedtrue
+\begin{document}
+\fontsize{10.5}{12.2}\selectfont
+\begin{center}
+  {\fontsize{25}{28}\selectfont\bfseries Jai Aakash S}\\[3pt]
+  {\large Machine Learning \& Computer Vision}\\[4pt]
+  Chennai, India\enspace|\enspace\href{mailto:jaiaakashs21@gmail.com}{jaiaakashs21@gmail.com}\enspace|\enspace +91 80986 15834\\[2pt]
+  \href{https://www.jaiaakash.xyz}{\underline{jaiaakash.xyz}}\enspace|\enspace
+  \href{https://github.com/JaiAakash21}{\underline{github.com/JaiAakash21}}\enspace|\enspace
+  \href{https://www.linkedin.com/in/jaiaakash21/}{\underline{linkedin.com/in/jaiaakash21}}
+\end{center}
+\vspace{-8pt}
+
+\section{Education}
+\entry{Rajalakshmi Engineering College, Chennai}{2024 -- 2028}
+B.E. Computer Science and Engineering\hfill\textbf{CGPA: 9.17}\par
+\section{Technical Skills}
+\textbf{Languages \& data:} Python, SQL, pandas, NumPy\\
+\textbf{ML \& vision:} scikit-learn, PyTorch, Torchvision, ResNet18 features, Random Forest, gradient boosting\\
+\textbf{Evaluation:} Chronological validation, seasonal baselines, MAE, RMSE, precision--recall, PR-AUC\\
+\textbf{Applications \& tools:} Streamlit, FastAPI, Matplotlib, Pillow, MANGO Workflow Platform, Git
+\section{Machine Learning \& Computer Vision Projects}
+\project{Bike Share Shift Planner}{Forecasting \& Evaluation}{https://github.com/JaiAakash21/rap-bike-share-demand-planner}
+\textit{Python, pandas, scikit-learn, Streamlit}
+\begin{itemize}
+  \item Built a midnight-issued, next-day hourly forecasting pipeline using only calendar facts and rental history available before issuance; excluded target-derived counts and future weather.
+  \item Tuned eight boosting configurations on two chronological validation folds before December evaluation. Compared a weekly baseline, seasonal autoregression and histogram gradient boosting.
+  \item Recorded holdout MAE of \textbf{53.62 rentals} for boosting versus \textbf{62.87} for the weekly baseline over \textbf{670 observed hours}; boosting RMSE was \textbf{86.24}. Preserved missing observations.
+  \item Added model-rerun explanations and crew preparation windows; reported a Christmas peak-timing failure and distinguished citywide demand forecasts from live station inventory.
+\end{itemize}
+\project{Industrial Defect Detection}{Image Inspection Workflow}{https://github.com/JaiAakash21/Industrial-Defect-Detection-Workflow}
+\textit{Python, PyTorch, Torchvision, scikit-learn, NumPy, Matplotlib, MANGO}
+\begin{itemize}
+  \item Built a MANGO workflow for image preparation, bottom/side/top view classification and good-versus-defective inspection using ResNet18 features and a Random Forest classifier.
+  \item Generated image-region heatmaps and precision--recall curves with PR-AUC evaluation; documented workflow stages and execution screenshots.
+\end{itemize}
+\section{Experience}
+\entry{Backend Development Intern \textnormal{| Zenvic Software Solutions Pvt. Ltd.}}{Jun -- Jul 2026}
+\begin{itemize}
+  \item Developed an LLM-assisted postmortem generator for InfraMind, retrieving similar past incidents through keyword and field matching to provide context for report drafting.
+  \item Built FastAPI endpoints for incident intake, root cause analysis, reporting and health checks, with Pydantic validation and SQLAlchemy persistence in SQLite.
+\end{itemize}
+\entry{Web Development Intern \textnormal{| Zenvic Software Solutions Pvt. Ltd.}}{Dec 2025}
+\begin{itemize}
+  \item Built reusable React components for responsive pages and resolved cross-browser rendering issues.
+\end{itemize}
+\section{Relevant Training \& Skill Badges}
+\begin{itemize}
+  \item \textbf{AI/ML using Manufacturing Analytics -- Navigating Growth and Opportunities (MANGO Platform)} --- IIT Madras / Walmart Center for Tech Excellence, Jun 2026; workshop with practical assessment.
+  \item \href{https://www.credly.com/badges/e5624e59-c2fc-47d2-aa5c-abf7ea477394/public_url}{\underline{Build Real World AI Applications with Gemini and Imagen Skill Badge}} --- Google Cloud, Sep 2026; hands-on challenge lab.
+\end{itemize}
+\section{Achievements}
+\textbf{Finalist:} Acentra Health Build to Care 2026 (Team Goodfellas); AI Nexus Hackathon.\\
+\textbf{First place:} Actionpackd 7PM Dev Challenge.
+% Planned study is separate from earned credentials. Set false to hide for applications.
+\ifshowplanned
+\vspace{5pt}\par{\small\textbf{Planned learning -- not yet earned:} Hugging Face AI Agents full course.}
+\fi
+\end{document}
